@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+
+i {
+  font-size: 28px;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+i:hover {
+  transform: scale(1.2);
+}
+
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.shopping-card-container {
+  background: white;
+  width: 90%;
+  max-width: 1200px;
+  border-radius: 20px;
+  padding: 40px;
+  margin: 50px 0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+
+.total-price {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.total {
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+
+.list-products {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+
+.card {
+  border: none;
+  border-radius: 20px;
+  padding: 20px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  border-radius: 15px;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.card-text {
+  color: #777;
+}
+
+
+.unit-price {
+  color: #667eea;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+
+.quantity {
+  font-size: 22px;
+  font-weight: bold;
+  min-width: 30px;
+  text-align: center;
+}
+
+
+.fa-plus-circle {
+  color: #28a745;
+}
+
+.fa-minus-circle {
+  color: #ffc107;
+}
+
+.fa-trash-alt {
+  color: #dc3545;
+}
+
+
+.fa-heart {
+  color: #aaa;
+}
+
+.fa-heart.liked {
+  color: red;
+  animation: pulse 0.3s ease;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.4);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
